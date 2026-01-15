@@ -1,15 +1,15 @@
-# Warp-core Endless-sky-homebrew-tap
+# homebrew-endless-sky-tap
 
 ## How do I install these formulae?
 
-`brew install warp-core/endless-sky-homebrew-tap/<formula>`
+`brew install warp-core/endless-sky-tap/<formula>`
 
-Or `brew tap warp-core/endless-sky-homebrew-tap` and then `brew install <formula>`.
+Or `brew tap warp-core/endless-sky-tap` and then `brew install <formula>`.
 
 Or, in a `brew bundle` `Brewfile`:
 
 ```ruby
-tap "warp-core/endless-sky-homebrew-tap"
+tap "warp-core/endless-sky-tap"
 brew "<formula>"
 ```
 
