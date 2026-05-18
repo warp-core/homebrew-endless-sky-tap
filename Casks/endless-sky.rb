@@ -1,5 +1,4 @@
 cask "endless-sky" do
-  depends_on :macos
   version "0.10.16"
   sha256 "09b999ecc91e8dd9778b711749f291be618d8da623b0cb614e5300c0caab49b6"
 
@@ -13,6 +12,8 @@ cask "endless-sky" do
     url :url
     strategy :github_latest
   end
+
+  depends_on :macos
 
   app "Endless Sky.app"
 
